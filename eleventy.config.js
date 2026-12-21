@@ -3,7 +3,7 @@ const pluginRss = require("@11ty/eleventy-plugin-rss");
 const addHash = require("./_11ty/helpers/addHash");
 const readableDate = require("./_11ty/helpers/readableDate");
 const minifyHTML = require("./_11ty/helpers/minifyHTML");
-const siteConfig = require("./content/_data/siteConfig");
+const siteConfig = require("./src/_data/siteConfig");
 const minifyXML = require("./_11ty/helpers/minifyXML");
 
 module.exports = function (eleventyConfig) {
@@ -56,7 +56,8 @@ module.exports = function (eleventyConfig) {
 
   return {
     dir: {
-      input: "content",
+      input: "src",
+      output: "_site",
     },
     templateFormats: ["md", "njk"],
     htmlTemplateEngine: "njk",

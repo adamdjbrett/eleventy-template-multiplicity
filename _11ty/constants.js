@@ -1,10 +1,10 @@
 const path = require("path");
-const siteConfig = require("../content/_data/siteConfig");
+const siteConfig = require("../src/_data/siteConfig");
 
 module.exports = {
   DEFAULT_FEED_TYPE: "rss",
   ALLOWED_FEED_TYPES: ["rss", "json"],
-  SITES_DIRECTORY: path.join("content", "sites"),
+  SITES_DIRECTORY: path.join("src", "sites"),
   ALLOWED_SITE_PROPERTIES: [
     "file",
     "name",

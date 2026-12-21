@@ -1,5 +1,5 @@
 const { DateTime } = require("luxon");
-const siteConfig = require("../../content/_data/siteConfig");
+const siteConfig = require("../../src/_data/siteConfig");
 
 const DATE_FORMAT = siteConfig.dateFormats.readable;
 

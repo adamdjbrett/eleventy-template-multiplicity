@@ -1,7 +1,7 @@
 const clc = require("cli-color");
-const { logPrefix: LOG_PREFIX } = require("../../content/_data/siteConfig");
+const { logPrefix: LOG_PREFIX } = require("../../src/_data/siteConfig");
 const { WARNING_PREFIX, ERROR_PREFIX, INFO_PREFIX, VERBOSE_PREFIX } = require("../constants");
-const siteConfig = require("../../content/_data/siteConfig");
+const siteConfig = require("../../src/_data/siteConfig");
 
 module.exports = {
   warn: (message) => {

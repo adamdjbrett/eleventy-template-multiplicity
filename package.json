@@ -8,7 +8,7 @@
     "build": "npm-run-all build:*",
     "postbuild": "npm run minify:js",
     "minify:js": "node ./build-scripts/minify",
-    "watch:eleventy": "npx eleventy --serve --quiet",
+    "watch:eleventy": "npx eleventy --quiet",
     "watch:sass": "sass --no-source-map --watch ./styles:_site/css --style compressed",
     "build:sass": "sass --no-source-map styles:_site/css --style compressed",
     "lint": "npx eslint .",
@@ -17,7 +17,7 @@
     "format:fix": "npx prettier . --write",
     "clean": "rimraf _site",
     "predev": "npm run clean",
-    "dev": "ELEVENTY_ENV=development npm-run-all build:sass --parallel watch:*",
+    "dev": "ELEVENTY_ENV=development npm-run-all build:sass --parallel watch:sass \"watch:eleventy -- --serve --port=8080\"",
     "debug": "DEBUG=Eleventy* npm run dev",
     "start": "npm run dev"
   },

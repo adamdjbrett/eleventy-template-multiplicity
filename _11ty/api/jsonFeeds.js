@@ -3,7 +3,7 @@ const siteMetadata = require("./siteMetadata");
 const logger = require("../helpers/logger");
 const { ELEVENTY_FETCH_OPTIONS } = require("../constants");
 const getFulfilledValues = require("../helpers/getFulfilledValues");
-const siteConfig = require("../../content/_data/siteConfig");
+const siteConfig = require("../../src/_data/siteConfig");
 const stripAndTruncateHTML = require("../helpers/stripAndTruncateHTML");
 
 module.exports = async () => {

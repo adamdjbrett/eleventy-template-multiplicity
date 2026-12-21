@@ -7,8 +7,8 @@ Alongside the template code, it also contains a GitHub action required to keep t
 ## Setup and personalization
 
 1. Fork the repository.
-2. Configure the site according to your preferences - see [`siteConfig.js`](./content/_data/siteConfig.js) and template files.
-3. Modify the list of feeds you want to aggregate - they are located in [`content/sites`](./content/sites/).
+2. Configure the site according to your preferences - see [`siteConfig.js`](./src/_data/siteConfig.js) and template files.
+3. Modify the list of feeds you want to aggregate - they are located in [`src/sites`](./src/sites/).
    1. Each site has the following properties:
       - `name` - name of the site
       - `url` - URL of the site
@@ -22,7 +22,7 @@ Alongside the template code, it also contains a GitHub action required to keep t
 
 ## Translation file
 
-See [`phrases.js`](./content/_data/phrases.js) for the list of translatable static phrases.
+See [`phrases.js`](./src/_data/phrases.js) for the list of translatable static phrases.
 
 ## Note on persisting feed cache
 

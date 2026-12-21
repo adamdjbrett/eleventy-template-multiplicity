@@ -4,7 +4,7 @@ const EleventyFetch = require("@11ty/eleventy-fetch");
 const imageType = import("image-type");
 const isSvg = import("is-svg");
 const sharp = require("sharp");
-const siteConfig = require("../../content/_data/siteConfig");
+const siteConfig = require("../../src/_data/siteConfig");
 const logger = require("./logger");
 
 const DIST_PATH = "_site";
